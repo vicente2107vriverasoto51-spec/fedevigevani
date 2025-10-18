@@ -158,11 +158,31 @@
             width: 0%;
             transition: width 1s ease;
         }
+
+        .happy-face {
+            font-size: 4em;
+            margin: 20px 0;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>⏰ Cacapipi</h1>
+        
+        <div class="happy-face">😊</div>
         
         <div class="timer-display" id="timerDisplay">00:00</div>
         
